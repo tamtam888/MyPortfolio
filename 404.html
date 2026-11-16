@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Portfolio link correction | Tamar Karwan</title>
+  <script>
+    (function () {
+      var canonicalPath = '/MyPortfolio/';
+      var path = window.location.pathname;
+      try { path = decodeURIComponent(path); } catch (e) { /* Keep the original path. */ }
+
+      // Messaging apps sometimes append invisible Unicode format characters.
+      // Only redirect if removing those characters produces the exact homepage path.
+      var cleaned = path.replace(/[\u200B-\u200F\u202A-\u202E\u2060\uFEFF]+$/g, '');
+      if (path !== canonicalPath && cleaned === canonicalPath) {
+        window.location.replace(
+          'https://tamtam888.github.io/MyPortfolio/' +
+          window.location.search + window.location.hash
+        );
+      }
+    }());
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 16px/1.6 system-ui, sans-serif; background: #f7f9fc; color: #182d51; }
+    main { max-width: 580px; padding: 36px; text-align: center; }
+    h1 { font-size: 1.8rem; margin: 0 0 16px; }
+    a { color: #2559ba; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Portfolio link not found</h1>
+    <p>The link may contain an extra character. You can open the portfolio using the link below.</p>
+    <p><a href="https://tamtam888.github.io/MyPortfolio/">Visit Tamar Karwan's portfolio</a></p>
+  </main>
+</body>
+</html>
