@@ -1,89 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Selected frontend projects by Tamar Karwan, including React, JavaScript, HealthTech, AI-assisted UX, customer support workflows, and productivity tools." />
-  <title>Projects - Tamar Karwan</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="projects.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Tamar Karwan’s frontend projects, with screenshots, live demos, and source code.">
+  <title>Projects | Tamar Karwan</title>
+  <link rel="stylesheet" href="style.css?v=20261212">
 </head>
 <body>
-  <nav>
-    <a href="index.html" class="nav-brand">Tamar Karwan</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="projects.html" class="active">Projects</a></li>
-      <li><a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-    </ul>
-  </nav>
-
-  <div class="container">
-    <a href="index.html" class="back-link">Back to Home</a>
-
-    <section class="hero hero-projects">
-      <div class="hero-text hero-text-center">
-        <span class="eyebrow">Portfolio</span>
-        <h1>Selected Projects</h1>
-        <p>Three flagship projects spanning HealthTech, AI interview practice, and customer support, built with modern frontend technologies and practical product workflows.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="nav-brand" href="./">Tamar Karwan</a>
+      <div class="nav-links"><a href="projects.html" aria-current="page">Work</a> <a href="about.html">About</a> <a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <header class="container page-intro">
+      <h1>Projects<span class="accent">.</span></h1>
+      <p class="lead">Independent web applications in healthcare, interview practice, customer support, music discovery, and productivity.</p>
+    </header>
+    <section class="work-section" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section-heading"><h2 id="featured-title">Featured work</h2></header>
+      <article class="flagship" aria-labelledby="medicalcare-title">
+        <div class="project-copy">
+          <p class="meta">HealthTech · Beta pilot</p>
+          <h3 id="medicalcare-title">MedicalCare</h3>
+          <p>I built a workspace for therapists to manage appointments, patient records, and session notes. It grew out of workflows I knew firsthand and was piloted with therapists.</p>
+          <p class="stack">React · JavaScript · Supabase · Medplum/FHIR</p>
+          <div class="actions">
+            <a class="btn" href="medicalcare.html">Read the case study <span aria-hidden="true">→</span></a>
+            <a href="https://demo-medical-care.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+          </div>
+        </div>
+        <div class="project-visual"><img src="images/medicalcare-cover.png" alt="MedicalCare dashboard with patient and appointment overviews" width="1907" height="1060" fetchpriority="high"></div>
+      </article>
+      <article class="project-row" id="interview-simulator" aria-labelledby="interview-simulator-title">
+        <div class="project-copy">
+          <p class="meta">Career tools</p>
+          <h3 id="interview-simulator-title">InterviewSim</h3>
+          <p>Practice job interviews in Hebrew or English, answer by voice or text, and review structured feedback.</p>
+          <p class="stack">React · JavaScript · OpenAI API · RTL</p>
+          <div class="actions project-links"><a href="https://interview-sim-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a> <a href="https://github.com/tamtam888/InterviewSim" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/InterviewSim%20AI%20Interview%20Simulator.png" alt="InterviewSim interface showing interviewer choices and bilingual practice" width="1672" height="941" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="project-row" id="cx-agent-assist" aria-labelledby="cx-agent-assist-title">
+        <div class="project-copy">
+          <p class="meta">Customer support</p>
+          <h3 id="cx-agent-assist-title">CX Agent Assist</h3>
+          <p>Work through sample support tickets, search a knowledge base, and draft replies with optional AI assistance.</p>
+          <p class="stack">React · JavaScript · OpenAI API · Vercel Functions</p>
+          <div class="actions project-links"><a href="https://cx-agent-assist.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a> <a href="https://github.com/tamtam888/CX-Agent-Assist" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/agent-assist-portfolio.jpg" alt="CX Agent Assist interface showing a sample support conversation" width="960" height="660" loading="lazy" decoding="async"></div>
+      </article>
+        <h2 class="additional-title">More projects</h2>
+      <article class="project-row" id="vibe-music" aria-labelledby="vibe-music-title">
+        <div class="project-copy">
+          <p class="meta">Music discovery</p>
+          <h3 id="vibe-music-title">VIBE Music</h3>
+          <p>Discover music by mood, energy, and tempo, with a listening flow that adapts to those choices.</p>
+          <p class="stack">React · TypeScript-based · Supabase · PWA</p>
+          <div class="actions project-links"><a href="https://vibe-music-app-phi.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a> <a href="https://github.com/tamtam888/vibe-music-app" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/vibe-music-cover.png" alt="VIBE Music listening interface" width="1907" height="1209" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="project-row" id="taskai" aria-labelledby="taskai-title">
+        <div class="project-copy">
+          <p class="meta">Productivity</p>
+          <h3 id="taskai-title">TaskAi</h3>
+          <p>Manage projects and tasks in a Hebrew-first workspace with dashboards, filters, and a focus mode. Sign-in is required to use the app.</p>
+          <p class="stack">Next.js · TypeScript-based · Supabase · RTL</p>
+          <div class="actions project-links"><a href="https://task-ai-one.vercel.app/login" target="_blank" rel="noopener noreferrer">Open app ↗</a> <a href="https://github.com/tamtam888/TaskAi" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/taskai-cover.png" alt="TaskAi Hebrew task management dashboard" width="1920" height="868" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="project-row" id="taskman" aria-labelledby="taskman-title">
+        <div class="project-copy">
+          <p class="meta">Productivity</p>
+          <h3 id="taskman-title">TaskMan</h3>
+          <p>Organize tasks by priority and deadline, earning points and levels as you complete them.</p>
+          <p class="stack">React · JavaScript · Jest · Docker · GitHub Actions</p>
+          <div class="actions project-links"><a href="https://taskman-yellow-user.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a> <a href="https://github.com/tamtam888/TaskMan" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/taskman-cover.png" alt="TaskMan gamified task management interface" width="1920" height="1390" loading="lazy" decoding="async"></div>
+      </article>
       </div>
     </section>
-
-    <section class="section">
-      <h3>Featured Projects</h3>
-      <div class="projects-grid featured-grid">
-        <article class="project-card featured-card featured-main flagship-card">
-          <div class="project-image-wrap"><img src="images/medicalcare-cover.png" alt="MedicalCare dashboard preview" class="project-image" /><span class="status-badge live">Beta Pilot</span></div>
-          <div class="project-body">
-            <h4>MedicalCare - AI-assisted HealthTech platform</h4>
-            <div class="tech">HealthTech beta tested with therapists · Public demo uses sample data</div>
-            <p>A therapist-focused HealthTech platform piloted with physiotherapists and hydrotherapists. Its public demo uses fictional patient records to demonstrate real-world clinical workflows.</p>
-            <p>Brings patient records, scheduling, treatment history, privacy-aware AI summaries, and video-based progress tracking into one bilingual workspace.</p>
-            <ul class="ai-features"><li>Piloted with therapists for workflow feedback</li><li>AI-assisted clinical summaries</li><li>Scheduling, history, and video progress tracking</li></ul>
-            <div class="project-tags"><span>React</span><span>JavaScript</span><span>Supabase</span><span>FullCalendar</span><span>Medplum/FHIR</span><span>IndexedDB</span><span>Hebrew RTL</span></div>
-            <div class="links"><a href="medicalcare.html">View Case Study</a><a href="https://demo-medical-care.vercel.app" target="_blank" rel="noopener noreferrer">View Live Demo</a><a href="https://github.com/tamtam888/MaddCare" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-          </div>
-        </article>
-
-        <article id="interview-simulator" class="project-card featured-card flagship-card">
-          <div class="project-image-wrap compact-image-wrap interview-preview"><a href="https://interview-sim-ten.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Try InterviewSim live" class="interview-cover-link"><img src="images/InterviewSim%20AI%20Interview%20Simulator.png" alt="InterviewSim showcase with interviewers, AI practice and feedback" class="project-image interview-hero-image" loading="lazy" onerror="this.hidden=true" /><span class="interview-cover-fallback"><strong>InterviewSim</strong><span>Realistic interviews · AI feedback · Hebrew &amp; English</span></span></a><span class="status-badge live">Live</span></div>
-          <div class="project-body"><h4>Interview Simulator - AI-assisted interview practice</h4><div class="tech">Bilingual React interview practice with structured feedback</div><p>Practice interviews for 10 professional roles in Hebrew or English. Start from a focused welcome screen, listen to the question or its rephrased version, respond by text or supported voice input, and review structured scores and improvement tips. AI speech and evaluation are optional; browser narration and local feedback provide fallbacks.</p><div class="project-tags"><span>React</span><span>JavaScript</span><span>Vite</span><span>OpenAI API (optional)</span><span>Voice Input &amp; Playback</span><span>Hebrew RTL</span></div><div class="links"><a href="https://interview-sim-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a><a href="https://github.com/tamtam888/InterviewSim" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
-        </article>
-
-        <article class="project-card featured-card flagship-card">
-          <div class="project-image-wrap compact-image-wrap"><img src="images/agent-assist-portfolio.jpg" alt="CX Agent Assist live AI support conversation with Gal, showing fictional customer messages and AI responses" class="project-image" loading="lazy" /><span class="status-badge live">Live Demo</span></div>
-          <div class="project-body">
-            <h4>CX Agent Assist - AI-powered Customer Support</h4>
-            <div class="tech">AI-assisted support workflows with a live interactive demo</div>
-            <p>A responsive customer support workspace for triaging fictional tickets, searching a knowledge base, drafting responses, and recording internal notes. Explore rules-based guidance or optional AI-powered, multi-turn conversations with two assistant personas.</p>
-            <p class="demo-note">Interactive demo with fictional data. No live CRM connection or customer messages are sent.</p>
-            <div class="project-tags"><span>React</span><span>JavaScript</span><span>Vite</span><span>OpenAI API</span><span>Vercel Serverless Functions</span><span>Responsive UI</span><span>Web Speech API</span></div>
-            <div class="links"><a href="https://cx-agent-assist.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a><a href="https://github.com/tamtam888/CX-Agent-Assist" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-          </div>
-        </article>
-
-        <article class="project-card featured-card">
-          <div class="project-image-wrap"><img src="images/vibe-music-cover.png" alt="VIBE Music preview" class="project-image" /><span class="status-badge live">Live</span></div>
-          <div class="project-body"><h4>VIBE Music</h4><div class="tech">Mood-first music experience with AI-style flow logic</div><p>VIBE Music organizes listening around mood, energy, BPM, and flow instead of static playlists.</p><div class="project-tags"><span>React</span><span>TypeScript-based</span><span>Supabase</span><span>PWA</span><span>Web Audio API</span><span>AI flow logic</span></div><div class="links"><a href="https://vibe-music-app-phi.vercel.app" target="_blank" rel="noopener noreferrer">Live</a><a href="https://github.com/tamtam888/vibe-music-app" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
-        </article>
-
-        <article class="project-card featured-card">
-          <div class="project-image-wrap"><img src="images/taskai-cover.png" alt="TaskAi preview" class="project-image" /><span class="status-badge progress">SaaS Project</span></div>
-          <div class="project-body"><h4>TaskAi</h4><div class="tech">Hebrew RTL task management SaaS</div><p>TaskAi is a smart task management product with projects, dashboards, focus mode, smart filters, protected routes, and secure per-user data access.</p><div class="project-tags"><span>Next.js</span><span>TypeScript-based</span><span>Supabase</span><span>RLS</span><span>RTL</span><span>shadcn/ui</span></div><div class="links"><a href="https://task-1mezh0h1x-tamar-karwans-projects.vercel.app/login" target="_blank" rel="noopener noreferrer">Live</a><a href="https://github.com/tamtam888/TaskAi" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
-        </article>
-
-        <article class="project-card featured-card">
-          <div class="project-image-wrap"><img src="images/taskman-cover.png" alt="TaskMan preview" class="project-image" /><span class="status-badge live">Live</span></div>
-          <div class="project-body"><h4>TaskMan</h4><div class="tech">Gamified React productivity app</div><p>TaskMan turns task management into a retro-style productivity experience with priorities, deadlines, scoring, levels, Google OAuth, testing, CI/CD, Docker, and responsive UI.</p><div class="project-tags"><span>React</span><span>JavaScript</span><span>Google OAuth</span><span>Jest</span><span>Docker</span><span>CI/CD</span></div><div class="links"><a href="https://taskman-yellow-user.vercel.app" target="_blank" rel="noopener noreferrer">Live</a><a href="https://github.com/tamtam888/TaskMan" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
-        </article>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="container footer-layout">
+      <div>
+        <h2>Let’s connect.</h2>
+        <a class="footer-email" href="mailto:tkarwan@gmail.com">tkarwan@gmail.com</a>
       </div>
-    </section>
-
-    
-  </div>
-
-  <footer>© 2026 Tamar Karwan | Built with care and clarity</footer>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/tamar-karwan-b4784b256" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="assets/Tamar_CV_English_Final.pdf" download>English CV</a>
+        <a href="assets/Tamar_CV_Hebrew_Final.pdf" download>Hebrew CV</a>
+      </div>
+    </div>
+  </footer>
   <script src="analytics.js" defer></script>
 </body>
 </html>

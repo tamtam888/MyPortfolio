@@ -1,140 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About - Tamar Karwan</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="about.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet Tamar Karwan, a frontend developer with a background in therapy and experience building React and AI applications.">
+  <title>About | Tamar Karwan</title>
+  <link rel="stylesheet" href="style.css?v=20261212">
 </head>
 <body>
-  <nav>
-    <a href="index.html" class="nav-brand">Tamar Karwan</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" class="active">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-    </ul>
-  </nav>
-
-  <div class="container">
-    <a href="index.html" class="back-link">← Back to Home</a>
-
-    <div class="hero">
-      <img src="images/profile_circle.png" alt="Tamar Karwan" class="hero-photo" />
-      <div class="hero-text">
-        <h1>Tamar Karwan</h1>
-        <h2>Frontend Developer | React &amp; JavaScript | AI-Assisted Development | AI Integration</h2>
-        <p>
-          Frontend developer focused on React, JavaScript, and integrating AI into existing and new web applications. With a background in therapy, I design product workflows
-          and build React and JavaScript applications, using AI-assisted development (vibe coding)
-          to accelerate prototyping, implementation, debugging, and testing while reviewing application
-          logic and code quality. My focus is on practical products that solve real user problems.
-        </p>
-        <div class="hero-btns">
-          <a href="mailto:tkarwan@gmail.com" class="btn btn-primary">Email Me</a>
-          <a href="https://linkedin.com/in/tamar-karwan-b4784b256" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
-          <a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
-          <a href="assets/Tamar_CV_English_Final.pdf" download class="btn btn-outline">CV English</a>
-          <a href="assets/Tamar_CV_Hebrew_Final.pdf" download class="btn btn-outline">CV Hebrew</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="nav-brand" href="./">Tamar Karwan</a>
+      <div class="nav-links"><a href="projects.html">Work</a> <a href="about.html" aria-current="page">About</a> <a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <header class="container hero about-intro">
+      <div>
+        <h1>About me<span class="accent">.</span></h1>
+        <p class="lead">I’m Tamar, a frontend developer building with React and JavaScript. My years in therapy taught me to pay attention to the steps people repeat every day. I bring that perspective to the interfaces I build.</p>
+        <div class="actions"><a class="btn" href="assets/Tamar_CV_English_Final.pdf" download>Download English CV</a><a href="assets/Tamar_CV_Hebrew_Final.pdf" download>Download Hebrew CV</a></div>
+      </div>
+      <div class="portrait"><img src="images/me_final.jpg" alt="Tamar Karwan" width="960" height="943" fetchpriority="high"></div>
+    </header>
+    <div class="container">
+      <section class="detail-section">
+        <h2>Technical skills</h2>
+        <dl class="detail-list">
+          <div><dt>Frontend</dt><dd>React, JavaScript, HTML, CSS, Tailwind CSS, Vite, responsive layouts, and Hebrew RTL.</dd></div>
+          <div><dt>AI and automation</dt><dd>OpenAI API integration, Make, n8n, and Airtable workflows.</dd></div>
+          <div><dt>Data and delivery</dt><dd>Supabase, IndexedDB, Medplum/FHIR, Jest, Docker, GitHub Actions, and Vercel.</dd></div>
+        </dl>
+      </section>
+      <section class="detail-section">
+        <h2>Experience</h2>
+        <div class="detail-list">
+          <article><h3>IT &amp; No-Code Automation Volunteer</h3><div><p class="meta">Election campaign headquarters · May 2026 to present</p><p>I support Airtable workflows and troubleshoot operational tools for campaign teams.</p></div></article>
+          <article><h3>Independent Frontend Development</h3><div><p class="meta">November 2025 to present</p><p>I design, build, and deploy React applications with responsive interfaces, AI integrations, and data workflows. Explore <a href="projects.html">the projects</a> for demos and code.</p></div></article>
+          <article><h3>Therapist, Hydrotherapist &amp; Specialized Instructor</h3><div><p class="meta">2003 to 2024</p><p>I worked with diverse clients on structured care planning, communication, and practical problem solving. That experience informed the workflows I built in MedicalCare.</p></div></article>
         </div>
+      </section>
+      <section class="detail-section">
+        <h2>Education and languages</h2>
+        <dl class="detail-list">
+          <div><dt>Training</dt><dd>Frontend development at she codes; and training in AI integration and workflow automation. I’m continuing to build my TypeScript and backend skills.</dd></div>
+          <div><dt>Languages</dt><dd>Hebrew (native) and English (professional communication).</dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="container footer-layout">
+      <div>
+        <h2>Let’s connect.</h2>
+        <a class="footer-email" href="mailto:tkarwan@gmail.com">tkarwan@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/tamar-karwan-b4784b256" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="assets/Tamar_CV_English_Final.pdf" download>English CV</a>
+        <a href="assets/Tamar_CV_Hebrew_Final.pdf" download>Hebrew CV</a>
       </div>
     </div>
-
-    <div class="section">
-      <h3>Technical Skills</h3>
-      <div class="skills-grid">
-        <div class="skill-card"><strong>Frontend</strong><span>React (Hooks, Context), JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite</span></div>
-        <div class="skill-card"><strong>AI-Assisted Development</strong><span>Claude Code, Cursor, Lovable, Bolt.new, Base44, ChatGPT · Vibe Coding workflows</span></div>
-        <div class="skill-card"><strong>AI Integration &amp; Automation</strong><span>OpenAI API, Prompt Engineering, Make, n8n, Airtable</span></div>
-        <div class="skill-card"><strong>DevOps &amp; Tools</strong><span>Docker, GitHub Actions, CI/CD, Jest, Git, GitHub, Vercel, Postman</span></div>
-        <div class="skill-card"><strong>HealthTech</strong><span>Medplum (FHIR), Supabase, IndexedDB, MediaRecorder API, FullCalendar</span></div>
-        <div class="skill-card"><strong>Learning</strong><span>Python basics (SHE CODES); exposure to TypeScript-based and Next.js projects through AI-assisted development</span></div>
-      </div>
-    </div>
-
-    <div class="section">
-      <h3>Featured Projects</h3>
-      <div class="proj-item">
-        <h4>MedicalCare - AI-assisted clinic management platform</h4>
-        <div class="tech">React · JavaScript · Supabase · FullCalendar · Medplum/FHIR · IndexedDB</div>
-        <p>Beta HealthTech platform delivered to real pilot users, including physiotherapists and hydrotherapists. Manages patient records, appointments, treatment workflows, privacy-aware AI summaries, and video-based progress tracking.</p>
-        <div class="links"><a href="medicalcare.html">View Case Study</a><a href="https://demo-medical-care.vercel.app" target="_blank" rel="noopener noreferrer">View Live Demo</a><a href="https://github.com/tamtam888/MaddCare" target="_blank" rel="noopener noreferrer">GitHub →</a></div>
-      </div>
-      <div class="proj-item">
-        <h4>Interview Simulator - Interview practice and feedback</h4>
-        <div class="tech">React · JavaScript · OpenAI API (optional) · Voice Input · Hebrew RTL</div>
-        <p>Bilingual interview practice across 10 roles, with typed or spoken answers, narrated questions, separate playback of rephrased questions, structured scoring, and session summaries. AI feedback and speech are optional, with browser voice and local practice feedback as fallbacks.</p>
-        <div class="links"><a href="https://interview-sim-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a><a href="projects.html#interview-simulator">View Project</a></div>
-      </div>
-      <div class="proj-item">
-        <h4>CX Agent Assist - AI-powered customer support</h4>
-        <div class="tech">React · JavaScript · Vite · OpenAI API · Vercel Functions</div>
-        <p>Interactive support workspace for fictional cases, featuring ticket analysis, a searchable knowledge base, internal notes, response drafting, and optional live AI-powered conversations. No real customer messages are sent.</p>
-        <div class="links"><a href="https://cx-agent-assist.vercel.app/" target="_blank" rel="noopener noreferrer">▶ Live</a><a href="https://github.com/tamtam888/CX-Agent-Assist" target="_blank" rel="noopener noreferrer">GitHub →</a></div>
-      </div>
-      <div class="proj-item">
-        <h4>VIBE Music - Mood-first music experience</h4>
-        <div class="tech">React 18 · TypeScript-based · Supabase · PWA · Web Audio API</div>
-        <p>Organizes listening around mood, energy, BPM, and flow instead of static playlists. Custom sequencing logic, cloud sync, PWA support, and Hebrew/English RTL.</p>
-        <div class="links"><a href="https://vibe-music-app-phi.vercel.app" target="_blank" rel="noopener noreferrer">▶ Live</a><a href="https://github.com/tamtam888/vibe-music-app" target="_blank" rel="noopener noreferrer">GitHub →</a></div>
-      </div>
-      <div class="proj-item">
-        <h4>TaskAi - Hebrew RTL task management SaaS</h4>
-        <div class="tech">Next.js · TypeScript-based · Supabase · RLS · shadcn/ui</div>
-        <p>Smart task management product with projects, dashboards, focus mode, smart filters, protected routes, and secure per-user data access.</p>
-        <div class="links"><a href="https://task-1mezh0h1x-tamar-karwans-projects.vercel.app/login" target="_blank" rel="noopener noreferrer">▶ Live</a><a href="https://github.com/tamtam888/TaskAi" target="_blank" rel="noopener noreferrer">GitHub →</a></div>
-      </div>
-      <div class="proj-item">
-        <h4>TaskMan - Gamified React productivity app</h4>
-        <div class="tech">React · JavaScript · Google OAuth · Jest · Docker · CI/CD</div>
-        <p>Turns task management into a retro-style productivity experience with priorities, deadlines, scoring, levels, Google OAuth, testing, and a full CI/CD pipeline.</p>
-        <div class="links"><a href="https://taskman-yellow-user.vercel.app" target="_blank" rel="noopener noreferrer">▶ Live</a><a href="https://github.com/tamtam888/TaskMan" target="_blank" rel="noopener noreferrer">GitHub →</a></div>
-      </div>
-
-    </div>
-
-    <div class="section">
-      <h3>Experience</h3>
-      <div class="exp-item">
-        <div class="exp-row"><strong>IT &amp; No-Code Automation Volunteer · Election Campaign Headquarters</strong><span>May 2026 – Present</span></div>
-        <ul>
-          <li>Support Airtable-based workflows, operational tools and user troubleshooting for campaign teams.</li>
-          <li>Help improve processes through no-code solutions, workflow automation and practical technical support.</li>
-        </ul>
-      </div>
-      <div class="exp-item">
-        <div class="exp-row"><strong>Frontend Developer · AI-Assisted Development &amp; AI Integration · Independent Projects</strong><span>Nov 2025 – Present</span></div>
-        <ul>
-          <li>Design, develop and deploy React and JavaScript applications with responsive interfaces, APIs and data workflows.</li>
-          <li>Build AI-assisted experiences in MedicalCare, InterviewSim and CX Agent Assist; document technical decisions and iterate on feedback.</li>
-        </ul>
-      </div>
-      <div class="exp-item">
-        <div class="exp-row"><strong>Therapist, Hydrotherapist &amp; Specialized Instructor</strong><span>2003 – 2024</span></div>
-        <ul>
-          <li>Applied user-centered problem solving, structured care planning and clear communication with diverse audiences.</li>
-          <li>Bring firsthand healthcare workflow knowledge to accessible, practical HealthTech product design.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="section">
-      <h3>Education &amp; Learning</h3>
-      <p><strong>she codes;</strong> - Frontend development training (React, JavaScript, HTML and CSS)</p>
-      <p><strong>AI &amp; Automation Training</strong> - AI integration, workflow automation and practical application development</p>
-      <p><strong>Continuing learning</strong> - TypeScript, backend foundations and AI solution architecture</p>
-    </div>
-
-    <div class="section">
-      <h3>Languages</h3>
-      <p>Hebrew - Native | English - Professional reading, writing and communication</p>
-    </div>
-  </div>
-
-  <footer>
-    © 2026 Tamar Karwan | Built with care and clarity
   </footer>
   <script src="analytics.js" defer></script>
 </body>

@@ -174,8 +174,10 @@
         href.includes('medicalcare.html')  ||
         href.includes('MaddCare'))          return 'MedicalCare';
     if (href.includes('vibe-music'))        return 'VIBE Music';
+    if (href.includes('interview-sim-ten')) return 'InterviewSim';
     if (href.includes('cx-agent-assist'))   return 'CX Agent Assist';
     if (href.includes('task-1mezh0h1x') ||
+        href.includes('task-ai-one.vercel.app') ||
         href.includes('TaskAi')         ||
         href.toLowerCase().includes('taskai')) return 'TaskAi';
     if (href.toLowerCase().includes('taskman')) return 'TaskMan';

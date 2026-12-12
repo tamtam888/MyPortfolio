@@ -6,7 +6,7 @@ I build human-centered web applications with React and JavaScript, and integrate
 
 ## Featured work
 
-The projects below match the current public portfolio and appear in the same order.
+The first three projects appear on the homepage. All six appear in this order on the Projects page.
 
 ### 1. MedicalCare — HealthTech platform
 A beta clinic-management platform shared with therapists for workflow feedback. The public demo uses fictional patient data. Includes patient records, treatment workflows, scheduling, bilingual/RTL UX, privacy-aware AI-assisted summaries, and video-based progress tracking.
@@ -39,7 +39,7 @@ Music discovery organized around mood, energy, BPM, and flow, with AI-style sequ
 ### 5. TaskAi — Hebrew RTL task management SaaS
 Tasks, projects, dashboards, focus mode, smart filters, protected routes, and per-user data access.
 
-[Live app](https://task-1mezh0h1x-tamar-karwans-projects.vercel.app/login) · [Repository](https://github.com/tamtam888/TaskAi)
+[Live app (sign-in required)](https://task-ai-one.vercel.app/login) · [Repository](https://github.com/tamtam888/TaskAi)
 
 **Stack:** Next.js, TypeScript-based codebase, Supabase, RLS, shadcn/ui.
 
@@ -60,13 +60,12 @@ MyPortfolio/
 ├── about.html        # Background, skills, and resume
 ├── projects.html     # Featured project cards and live/code links
 ├── medicalcare.html  # MedicalCare case study
-├── style.css         # Home/global styling
-├── projects.css      # Project-page styling
+├── style.css         # Shared portfolio styling
 ├── images/           # Project cover images
 └── assets/           # Resume downloads and other assets
 ```
 
-The InterviewSim and CX Agent Assist cards use verified screenshots stored in `images/`. The three flagship projects appear first across Home, About, Projects, and this README. The private math tutor project is in development and is not yet listed as a completed showcase.
+The InterviewSim and CX Agent Assist cards use verified screenshots stored in `images/`. The three flagship projects lead the homepage and Projects page. The private math tutor project is in development and is not yet listed as a completed showcase.
 
 ## Contact
 

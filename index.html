@@ -1,71 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Tamar Karwan - Frontend Developer using React, JavaScript, AI-assisted development and AI API integration to build practical web applications." />
-  <title>Tamar Karwan | Frontend Developer | AI-Assisted Development & Integration</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tamar Karwan builds React and AI-powered web applications for healthcare, interview practice, and customer support.">
+  <link rel="canonical" href="https://tamtam888.github.io/MyPortfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tamar Karwan | Frontend Developer">
+  <meta property="og:description" content="Selected React and AI applications by Tamar Karwan, featuring MedicalCare, a clinic workspace piloted with therapists.">
+  <meta property="og:url" content="https://tamtam888.github.io/MyPortfolio/">
+  <meta property="og:image" content="https://tamtam888.github.io/MyPortfolio/images/medicalcare-cover.png">
+  <meta property="og:image:alt" content="MedicalCare dashboard with patient and appointment overviews">
+  <title>Tamar Karwan | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css?v=20261212">
 </head>
 <body>
-  <header class="hero-section">
-    <img src="images/me_final.jpg" alt="Tamar Karwan" class="profile-photo" />
-    <div class="hero-text">
-      <h1>Tamar Karwan</h1>
-      <h2>Frontend Developer | React &amp; JavaScript | AI-Assisted Development | AI Integration</h2>
-      <p>
-        I build React and JavaScript web applications and integrate AI capabilities into existing
-        and new products. Drawing on a background in therapy, I focus on clear interfaces,
-        practical workflows, and human-centered UX.
-      </p>
-      <div class="social-links">
-        <a href="projects.html" class="btn">View Projects</a>
-        <a href="about.html" class="btn btn-outline">About &amp; Resume</a>
-        <a href="assets/Tamar_CV_English_Final.pdf" download class="btn btn-outline">CV English</a>
-        <a href="assets/Tamar_CV_Hebrew_Final.pdf" download class="btn btn-outline">CV Hebrew</a>
-        <a href="https://www.linkedin.com/in/tamar-karwan-b4784b256" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
-        <a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
-        <a href="mailto:tkarwan@gmail.com" class="btn btn-outline">Contact</a>
-      </div>
-    </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="nav-brand" href="./" aria-current="page">Tamar Karwan</a>
+      <div class="nav-links"><a href="projects.html">Work</a> <a href="about.html">About</a> <a href="#contact">Contact</a></div>
+    </nav>
   </header>
-
-  <main class="container">
-    <section class="section">
-      <h2 class="section-title">Featured Work</h2>
-      <div class="cards">
-        <a href="medicalcare.html" class="card">
-          <span class="card-title">MaddCare</span>
-          <span class="card-sub">Beta HealthTech platform delivered to real pilot users</span>
-        </a>
-        <a href="https://interview-sim-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="card">
-          <span class="card-title">Interview Simulator</span>
-          <span class="card-sub">Bilingual AI interview practice, spoken questions, voice answers, and structured feedback</span>
-        </a>
-        <a href="https://cx-agent-assist.vercel.app/" target="_blank" rel="noopener noreferrer" class="card">
-          <span class="card-title">CX Agent Assist</span>
-          <span class="card-sub">AI-assisted support workflows, knowledge base, and interactive case conversations</span>
-        </a>
-        <a href="https://vibe-music-app-phi.vercel.app" target="_blank" rel="noopener noreferrer" class="card">
-          <span class="card-title">VIBE Music</span>
-          <span class="card-sub">Mood-first music experience with AI-style flow logic</span>
-        </a>
-        <a href="https://task-1mezh0h1x-tamar-karwans-projects.vercel.app/login" target="_blank" rel="noopener noreferrer" class="card">
-          <span class="card-title">TaskAi</span>
-          <span class="card-sub">Hebrew RTL task management SaaS with Supabase and dashboards</span>
-        </a>
-        <a href="https://taskman-yellow-user.vercel.app" target="_blank" rel="noopener noreferrer" class="card">
-          <span class="card-title">TaskMan</span>
-          <span class="card-sub">Gamified React productivity app with testing, Docker, and CI/CD</span>
-        </a>
+  <main id="main">
+    <section class="container hero" aria-labelledby="intro-title">
+      <div>
+        <h1 id="intro-title">Tamar Karwan<span class="accent">.</span></h1>
+        <p class="hero-role">Frontend Developer <span aria-hidden="true">/</span> React &amp; AI Applications</p>
+        <p class="lead">I build web apps for healthcare, career practice, and customer support. My background in therapy informs how I design the workflows people use every day.</p>
+        <div class="actions">
+          <a class="btn" href="#work">View my work <span aria-hidden="true">↓</span></a>
+          <a href="assets/Tamar_CV_English_Final.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <div class="portrait"><img src="images/me_final.jpg" alt="Tamar Karwan" width="960" height="943" fetchpriority="high"></div>
+    </section>
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-heading"><h2 id="work-title">Selected work</h2><a href="projects.html">All projects <span aria-hidden="true">→</span></a></header>
+      <article class="flagship" aria-labelledby="medicalcare-title">
+        <div class="project-copy">
+          <p class="meta">HealthTech · Beta pilot</p>
+          <h3 id="medicalcare-title">MedicalCare</h3>
+          <p>I built a workspace for therapists to manage appointments, patient records, and session notes. It grew out of workflows I knew firsthand and was piloted with therapists.</p>
+          <p class="stack">React · JavaScript · Supabase · Medplum/FHIR</p>
+          <div class="actions">
+            <a class="btn" href="medicalcare.html">Read the case study <span aria-hidden="true">→</span></a>
+            <a href="https://demo-medical-care.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+          </div>
+        </div>
+        <div class="project-visual"><img src="images/medicalcare-cover.png" alt="MedicalCare dashboard with patient and appointment overviews" width="1907" height="1060" fetchpriority="high"></div>
+      </article>
+      <article class="project-row" id="interview-simulator" aria-labelledby="interview-simulator-title">
+        <div class="project-copy">
+          <p class="meta">Career tools</p>
+          <h3 id="interview-simulator-title">InterviewSim</h3>
+          <p>Practice job interviews in Hebrew or English, answer by voice or text, and review structured feedback.</p>
+          <p class="stack">React · JavaScript · OpenAI API · RTL</p>
+          <div class="actions project-links"><a href="https://interview-sim-ten.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a> <a href="https://github.com/tamtam888/InterviewSim" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/InterviewSim%20AI%20Interview%20Simulator.png" alt="InterviewSim interface showing interviewer choices and bilingual practice" width="1672" height="941" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="project-row" id="cx-agent-assist" aria-labelledby="cx-agent-assist-title">
+        <div class="project-copy">
+          <p class="meta">Customer support</p>
+          <h3 id="cx-agent-assist-title">CX Agent Assist</h3>
+          <p>Work through sample support tickets, search a knowledge base, and draft replies with optional AI assistance.</p>
+          <p class="stack">React · JavaScript · OpenAI API · Vercel Functions</p>
+          <div class="actions project-links"><a href="https://cx-agent-assist.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a> <a href="https://github.com/tamtam888/CX-Agent-Assist" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+        </div>
+        <div class="project-visual"><img src="images/agent-assist-portfolio.jpg" alt="CX Agent Assist interface showing a sample support conversation" width="960" height="660" loading="lazy" decoding="async"></div>
+      </article>
+        <div class="section-end"><a class="btn btn-outline" href="projects.html">Browse all projects <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
   </main>
-
-  <footer>
-    <p>© <span id="year"></span> Tamar Karwan • Portfolio built with HTML, CSS, JavaScript, and product thinking</p>
+  <footer class="site-footer" id="contact">
+    <div class="container footer-layout">
+      <div>
+        <h2>Let’s connect.</h2>
+        <a class="footer-email" href="mailto:tkarwan@gmail.com">tkarwan@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/tamar-karwan-b4784b256" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/tamtam888" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="assets/Tamar_CV_English_Final.pdf" download>English CV</a>
+        <a href="assets/Tamar_CV_Hebrew_Final.pdf" download>Hebrew CV</a>
+      </div>
+    </div>
   </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
   <script src="analytics.js" defer></script>
 </body>
 </html>
