@@ -94,6 +94,10 @@ img, video { display: block; max-width: 100%; height: auto; }
   aspect-ratio: 1 / 1.04;
   object-fit: cover;
   border-radius: 0.5rem;
+  /* Fade the perimeter into the page while keeping the face fully opaque. */
+  mask-image: linear-gradient(to right, transparent, black 16%, black 84%, transparent),
+    linear-gradient(to bottom, transparent, black 13%, black 72%, transparent);
+  mask-composite: intersect;
 }
 
 .actions { gap: 0.375rem 1.25rem; flex-wrap: wrap; margin-top: 1.5rem; }
